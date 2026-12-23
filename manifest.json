@@ -1,0 +1,18 @@
+{
+  "name": "清账 Ultra — iPhone 旗舰级智能防重记账",
+  "short_name": "清账 Ultra",
+  "description": "面向微信、支付宝、银行卡多渠道支出的旗舰级个人自动记账 PWA，支持 iPhone 轻点背面截屏 OCR、一句话极速记账、跨渠道资金流向图谱、消费热力图、待报销/AA 一键核销与精美复盘海报生成。",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f172a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
